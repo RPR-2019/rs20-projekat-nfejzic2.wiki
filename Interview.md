@@ -1,13 +1,4 @@
 # Preview aplikacije:
-### Korisnici:
-Svrha aplikacije je da olaksa dostupnost naucnih radova zajednici. Predvidjeno je da postoje tri vrste usera: Guest, User, Moderator.
-- Guest - korisnik koji nije prijavljen i nema kreiran korisnicki racun na aplikacij te ima mogucnost samo citanja radova i komentara.
-- User - korisnik koji je kreirao i prijavio se na svoj korisnicki racun. Ima mogucnost citanja, dodavanja i brisanja svojih radova. Takodjer moze dodavati i brisati svoje komentare na druge radove, kao i ocijenjivati druge radove.
-- Moderator - jednistveni postojeci korisnicki racun koji dolazi uz aplikaciju. Razlike ovlastenja moderatora u odnosu na prijavljenog korisnika su sljedece:
-1. Provjera i odobravanje prikaza dokumenata koje su korisnici dodali (Ovim nacinom bi se izbjeglo dodavanje bezveznih i nevezanih dokumenata).
-2. Brisanje svojih i korisnikovih komentara i dokumenata.
-3. Davanje drugim prijavljenim korisnicima navedena ovlastenja.
-
 ### Kreiranje:
 - Korisnicki racun:
 1. Ime i prezime
@@ -23,12 +14,22 @@ Svrha aplikacije je da olaksa dostupnost naucnih radova zajednici. Predvidjeno j
 3. Nauka o kojoj se radi u dokumentu
 4. Apstrakt rada
 
+### Korisnici:
+Svrha aplikacije je da olaksa dostupnost naucnih radova zajednici. Predvidjeno je da postoje tri vrste usera: Guest, User, Moderator.
+- Guest - korisnik koji nije prijavljen i nema kreiran korisnicki racun na aplikacij te ima mogucnost samo citanja radova i komentara.
+- User - korisnik koji je kreirao i prijavio se na svoj korisnicki racun. Ima mogucnost citanja, dodavanja i brisanja svojih radova. Takodjer moze dodavati i brisati svoje komentare na druge radove, kao i ocijenjivati druge radove.
+- Moderator - jednistveni postojeci korisnicki racun koji dolazi uz aplikaciju. Razlike ovlastenja moderatora u odnosu na prijavljenog korisnika su sljedece:
+1. Provjera i odobravanje prikaza dokumenata koje su korisnici dodali (Ovim nacinom bi se izbjeglo dodavanje bezveznih i nevezanih dokumenata).
+2. Brisanje svojih i korisnikovih komentara i dokumenata.
+3. Davanje drugim prijavljenim korisnicima navedena ovlastenja.
+
 ### Nacin rada aplikacije:
 Rad treba biti u PDF formatu da bi se mogao dodati u aplikaciju, u suprotnom uopste nece biti proslijedjeni moderatoru na provjeru.
 Svakom radu ce biti dodijeljen jedinstveni ID broj prilikom odobravanja od strane moderatora.
 Primarno su dostupni svi radovi svima, medjutim to ce se moci promjeniti nakon odobravanja rada.
-Predvidjeno je da aplikacija takodjer sadrzi i search bar gdje se mogu traziti radovi po imenu ili njihovom jedinstvenom ID. 
-Prilikom otvaranja nekog rada pojavljuje se prikaz detalja koje sadrzi dokument, attachment tog rada i naziv autora na koji ce se klikom moci otvoritil profil tog korisnika gdje ce biti njegovi javni podaci biti dostupni kao i njegovi radovi. 
+Predvidjeno je da aplikacija takodjer sadrzi i search bar gdje se mogu traziti radovi po imenu ili njihovom jedinstvenom ID.
+Pokretanjem aplikacije, rad zapocinje u pocetnoj stranici u kojoj se nalaze najbolje ocijenjeni radovi iz nasumicnih nauka.
+Prilikom otvaranja nekog rada pojavljuje se prikaz detalja koje sadrzi dokument, attachment tog rada i naziv autora na koji ce se klikom moci otvoritil profil tog korisnika gdje ce biti njegovi javni podaci biti dostupni kao i njegovi radovi.
 
 # Pitanja:
 1. Da li je uredu ovaj sistem sa tri vrste korisnika ili bi trebalo dodati jos neku kategoriju prijave?
@@ -38,4 +39,4 @@ Prilikom otvaranja nekog rada pojavljuje se prikaz detalja koje sadrzi dokument,
 5. Da li treba autoru omoguciti da odabere prikaz radova i njegovih podataka samo prijavljenim korisnicima ili nikome?
 6. Da li treba da dokumenti sadrze path lokalno do datoteka ili treba koristiti url?
 7. Da li treba omoguciti moderatoru da moze poslati privatni komentar ukoliko je rad odbijen.
-8. Da li je potrebno kreirati pocetnu stranicu u kojoj ce se izbacivati nasumicno najbolje ocijenjeni radovi?
+8. Da li je potrebno kreirati pocetnu stranicu u kojoj ce se izbacivati najbolje ocijenjeni radovi u nasumicnim naukama?
