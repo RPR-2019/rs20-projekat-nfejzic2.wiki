@@ -40,3 +40,13 @@ Prilikom otvaranja nekog rada pojavljuje se prikaz detalja koje sadrzi dokument,
 6. Da li treba da dokumenti sadrze path lokalno do datoteka ili treba koristiti url?
 7. Da li treba omoguciti moderatoru da moze poslati privatni komentar ukoliko je rad odbijen.
 8. Da li je potrebno kreirati pocetnu stranicu u kojoj ce se izbacivati najbolje ocijenjeni radovi u nasumicnim naukama?
+
+# Odgovori:
+
+1. Sistem sa tri vrste korisnika je idealan za ovu vrstu aplikacije.
+2. Smatram da je dovoljna mogućnost download-ovanja pdf dokumenta, ali vi svakako ovo uradite po svom izboru.
+3. Ne, za početak je dovoljan jedan moderator.
+4. Za ovu svrhu neka postoji samo jedan moderator, koji ipak neće moći dodjeljivati takva parva drugim korisnicima.
+5. Autoru treba ostaviti na izbor da odluči da li će neki dokument biti javan ili privatan. Kada su u pitanju prijavljeni korisnici i guest korisnici, eventualna razlika može biti u tome što guest korisnik nema pravo download-ovanja dokumenta. 
+7. Da, dobra ideja je da moderator ostavlja privatne komentare.
+8. Da, poželjno je da se na početnoj stranici nalaze najbolje ocijenjeni radovi. 
